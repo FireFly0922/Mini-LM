@@ -1,6 +1,6 @@
 # 极简pytorch教程
 
-before P0, something need to know
+before Part0, something need to know
 
 ## tensor常用API
 
